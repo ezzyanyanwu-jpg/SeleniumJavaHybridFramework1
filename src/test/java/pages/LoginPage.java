@@ -19,7 +19,7 @@ public class LoginPage extends BasePage {
     public void login(String user, String pass){
 
         driver.findElement(username).clear();
-        driver.findElement(username).sendKeys(user);
+        driver.findElement(username).sendKeys(user); ///
         driver.findElement(password).clear();
         driver.findElement(password).sendKeys(pass);
         driver.findElement(loginButton).click();
